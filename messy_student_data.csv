@@ -1,0 +1,9 @@
+Student_ID,Name,Age,Department,Marks,Attendance,Email
+101,Rahul,20.0,Mechanical,78.0,85%,rahul@gmail.com
+102,Anu,21.0,mechanical,82.0,90%,anu@gmail.com
+103,Ravi,,Mechanical,75.0,88%,ravi@gmail.com
+104,Priya,20.0,Mechanical,91.0,,priya@gmail.com
+105,Arjun,22.0,Mech,67.0,76%,arjun@gmail.com
+105,Arjun,22.0,Mech,67.0,76%,arjun@gmail.com
+106,Sneha,21.0,MECHANICAL,,81%,sneha@gmail.com
+107,Kiran,20.0,Mechanical,88.0,85,kiran@gmail.com
